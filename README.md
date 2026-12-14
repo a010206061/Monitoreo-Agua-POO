@@ -8,8 +8,6 @@
 
 Sistema desarrollado en **C++** bajo el paradigma de **Programación Orientada a Objetos (POO)** y metodología **SCRUM** para simular una red dinámica de sensores de calidad del agua (pH y temperatura), alineado al **ODS 6 (Agua limpia y saneamiento)**.
 
-Incluye validación segura de entradas en consola, doble manejo de excepciones personalizadas, registro histórico en `.txt` con marca de tiempo y generación automática de un **Dashboard Web estilo SCADA** en HTML5 con auto-actualización en vivo.
-
 ---
 
 ## 🎯 Problema y Alineación con ODS 6
@@ -47,8 +45,9 @@ El deterioro en la calidad de los cuerpos de agua dulce requiere una detección 
 
 ```text
 Monitoreo-Agua-POO/
-├── Monitoreo-Agua-POO/       # Carpeta del proyecto (código fuente final .cpp)
+├── Monitoreo-Agua-POO/          # Proyecto base (Sprint 2)
 ├── .gitattributes
 ├── .gitignore
-├── Monitoreo-Agua-POO.slnx   # Solución de Visual Studio
-└── README.md                 # Documentación principal del proyecto
+├── Monitoreo-Agua-POO.slnx      # Solución de Visual Studio
+├── README.md                    # Documentación principal y manual de usuario
+└── monitoreo de agua final.cpp  # Código fuente final (Sprint 3)
